@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Productivity App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#136dec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101822",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.25rem", 
+                "lg": "0.5rem", 
+                "xl": "0.75rem", 
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex h-screen w-full">
+<aside class="w-64 flex-shrink-0 flex flex-col bg-white dark:bg-[#18222e] border-r border-slate-200 dark:border-slate-800 p-4">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 px-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Application logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMtPCO85TURYFoUzn8yKgbQHhy_1PHmqACM-8rMJaECFHFCE7GYJar_T8Nzbz9trpC7NQze8rKq6BpRwTtbMFRhqsbjQpPbGdkK6ulRFuIXbsM8I_3ME1SRESje8tRmwayPgMztFZNf-nCLLkb19IHb3ZCgsX_JjD_y6r88UfVLQqVbhVQIPmtWXOU8GOVGFAXvBzS_YwyqBife9PWlIioqSqjkETYW2i5xNa_wALqCCu4jAcvXYBiPly8N9_3Hv4y9X4hdMoYow");'></div>
+<div class="flex flex-col">
+<h1 class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Productivity App</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Workspace</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1 mt-4">
+<div class="flex items-center gap-3 px-3 py-2 text-slate-900 dark:text-white">
+<span class="material-symbols-outlined text-lg">folder_managed</span>
+<p class="text-sm font-medium leading-normal">Projects</p>
+</div>
+<div class="pl-6">
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-300">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">description</span>
+<p class="text-sm font-medium leading-normal">Files</p>
+</div>
+<div class="pl-6">
+<a class="block text-sm font-medium py-2 px-3 text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary-300" href="#">Annual_Report.docx</a>
+<a class="block text-sm font-medium py-2 px-3 text-primary dark:text-primary-300" href="#">Meeting_Notes.txt</a>
+<a class="block text-sm font-medium py-2 px-3 text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary-300" href="#">Q3_Roadmap.pdf</a>
+</div>
+</div>
+</nav>
+</div>
+</aside>
+<main class="flex-1 flex flex-col">
+<header class="flex justify-between items-center gap-2 px-6 py-3 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-[#18222e]">
+<div class="flex flex-wrap items-center gap-2">
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary-300" href="#">Project Zeus</a>
+<span class="text-slate-400 dark:text-slate-500 text-sm font-medium leading-normal">/</span>
+<span class="text-slate-900 dark:text-white text-sm font-medium leading-normal">Meeting_Notes.txt</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-600 dark:text-slate-300 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-xl">share</span>
+</button>
+<button class="p-2 text-slate-600 dark:text-slate-300 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-xl">ios_share</span>
+</button>
+<button class="p-2 text-slate-600 dark:text-slate-300 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-xl">settings</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-9 bg-primary text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-4">
+<span class="material-symbols-outlined text-lg">save</span>
+<span class="truncate">Save</span>
+</button>
+</div>
+</header>
+<div class="flex-1 overflow-y-auto p-6 md:p-8">
+<p class="text-slate-800 dark:text-slate-300 text-base font-normal leading-relaxed">
+                    This is the central content area where the file content is displayed and can be edited. It supports rich text formatting, allowing users to create and modify documents with ease. When no file is selected, a placeholder message will guide the user to open a file from the navigation panel on the left.
+                    <br/><br/>
+                    Users can collaborate in real-time, with changes from different contributors highlighted to maintain clarity. The editor offers a distraction-free mode to help focus on writing.
+                    <br/><br/>
+                    Formatting options include bold, italics, underline, lists, and headings. Code blocks are also supported with syntax highlighting for various programming languages, making it a versatile tool for both writers and developers.
+                </p>
+</div>
+<footer class="px-6 py-2 border-t border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal">Word Count: 128 | Last saved: 3 minutes ago</p>
+</footer>
+</main>
+<aside class="w-80 flex-shrink-0 flex flex-col bg-white dark:bg-[#18222e] border-l border-slate-200 dark:border-slate-800">
+<header class="flex items-center justify-between p-4 border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwk1F-FfMU9rnnFUkz9M9xuILG5L1h6YH9VdibReXJI7JpVlGmxkmy7mjKWTuQV4Pxsqq14G1r5e8f_zhantOtO3C040qODmGxCzWX5LX7l13Dd97p1vszgrivqJNedQDtmvvkSaMuZyrVbbSjFZBsO9bNk2laLypuduIDyJgpMa_FCW4V-6e0yuMZ4arB8s9UINBOJXpopvg8bgCyEAqFQ6LdPR5JukfWFZzuUToe6NIBu-9_Yy15G7qkNVM4_9MoowfB6rbpuw");'></div>
+<span class="absolute bottom-0 right-0 block h-2.5 w-2.5 rounded-full bg-green-500 border-2 border-white dark:border-[#18222e]"></span>
+</div>
+<div class="flex flex-col">
+<h2 class="text-sm font-semibold text-slate-900 dark:text-white">AI Assistant</h2>
+<p class="text-xs text-slate-500 dark:text-slate-400">Online</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-xl">more_horiz</span>
+</button>
+</div>
+</header>
+<div class="flex-1 p-4 overflow-y-auto space-y-6">
+<div class="flex items-start gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwk1F-FfMU9rnnFUkz9M9xuILG5L1h6YH9VdibReXJI7JpVlGmxkmy7mjKWTuQV4Pxsqq14G1r5e8f_zhantOtO3C040qODmGxCzWX5LX7l13Dd97p1vszgrivqJNedQDtmvvkSaMuZyrVbbSjFZBsO9bNk2laLypuduIDyJgpMa_FCW4V-6e0yuMZ4arB8s9UINBOJXpopvg8bgCyEAqFQ6LdPR5JukfWFZzuUToe6NIBu-9_Yy15G7qkNVM4_9MoowfB6rbpuw");'></div>
+<div class="bg-slate-100 dark:bg-slate-800 rounded-lg rounded-tl-none p-3 text-sm">
+<p class="text-slate-800 dark:text-slate-200">Hello! How can I help you with your document today?</p>
+</div>
+</div>
+<div class="flex items-start gap-3 flex-row-reverse">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwk1F-FfMU9rnnFUkz9M9xuILG5L1h6YH9VdibReXJI7JpVlGmxkmy7mjKWTuQV4Pxsqq14G1r5e8f_zhantOtO3C040qODmGxCzWX5LX7l13Dd97p1vszgrivqJNedQDtmvvkSaMuZyrVbbSjFZBsO9bNk2laLypuduIDyJgpMa_FCW4V-6e0yuMZ4arB8s9UINBOJXpopvg8bgCyEAqFQ6LdPR5JukfWFZzuUToe6NIBu-9_Yy15G7qkNVM4_9MoowfB6rbpuw");'></div>
+<div class="bg-primary text-white rounded-lg rounded-tr-none p-3 text-sm">
+<p>Can you summarize the main points of this document?</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-8 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwk1F-FfMU9rnnFUkz9M9xuILG5L1h6YH9VdibReXJI7JpVlGmxkmy7mjKWTuQV4Pxsqq14G1r5e8f_zhantOtO3C040qODmGxCzWX5LX7l13Dd97p1vszgrivqJNedQDtmvvkSaMuZyrVbbSjFZBsO9bNk2laLypuduIDyJgpMa_FCW4V-6e0yuMZ4arB8s9UINBOJXpopvg8bgCyEAqFQ6LdPR5JukfWFZzuUToe6NIBu-9_Yy15G7qkNVM4_9MoowfB6rbpuw");'></div>
+<div class="bg-slate-100 dark:bg-slate-800 rounded-lg rounded-tl-none p-3 text-sm">
+<p class="text-slate-800 dark:text-slate-200">Certainly! The document outlines the Q3 roadmap, focusing on three key areas: launching the new mobile app, expanding into the European market, and enhancing user collaboration features.</p>
+</div>
+</div>
+</div>
+<div class="p-4 border-t border-slate-200 dark:border-slate-800">
+<div class="relative">
+<input class="w-full bg-slate-100 dark:bg-slate-800 border-transparent rounded-lg pl-10 pr-12 py-2 text-sm focus:ring-primary focus:border-primary dark:text-white" placeholder="Type a message..." type="text"/>
+<button class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-primary dark:text-primary-300 hover:text-primary-600 dark:hover:text-primary-200">
+<span class="material-symbols-outlined text-xl">send</span>
+</button>
+</div>
+</div>
+</aside>
+</div>
+</body></html>

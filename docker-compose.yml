@@ -1,0 +1,17 @@
+services:
+  api:
+    build: ./api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./api/tactic:/app
+
+  frontend:
+    build: ./app/
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./app:/app
+      - ./app/node_modules:/app/node_modules
+    depends_on:
+      - api
